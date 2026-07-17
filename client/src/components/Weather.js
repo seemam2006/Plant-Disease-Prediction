@@ -71,8 +71,8 @@ function Weather() {
   };
 
   useEffect(() => {
-    getWeather(district);
-  }, []);
+  getWeather(district);
+}, [district]);
 
   const handleSearch = () => {
     getWeather(district);
